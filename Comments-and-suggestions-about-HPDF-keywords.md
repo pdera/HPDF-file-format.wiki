@@ -33,7 +33,7 @@ VOLUME0_source = Shim et al. (2010) Amr. Mineral 1, 001-002
 
 VOLUME0_method =Rietveld refinement
 
-VOLUME0_source =A^3
+VOLUME0_unit =A^3
 
 
 K0: 164.2
