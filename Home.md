@@ -18,4 +18,4 @@ Here is a link to the current HPDF keyword dictionary:
 * Each line of the HPDF file starts with a keyword, which is a string up to 8 upper case characters, terminated with a colon. 
 * The keywords typically define type of parameter characterizing given material, however, there are also special keywords, e.g. describing  version of the HPDF file (VERSION:), allowing to include comments (COMMENT:), etc.
 * The keyword is followed by a parameter value, which can be numeric or string type. 
-* some parameters/keywords require multiple numeric values (array of numbers). An example of this is DIHKL: which in JCPDS version 4 requires 5 numeric values corresponding to d-spacing, intensity and three hkl indices.
+* Some parameters/keywords require multiple numeric values (array of numbers). An example of this is DIHKL: which in JCPDS version 4 requires 5 numeric values corresponding to d-spacing, intensity and three hkl indices.
