@@ -1,7 +1,8 @@
 ### C. Prescher
 
 (1) Dioptas can create jcpds files from cif files on every platform (Dan's solution is based on pymatgen which does not work on windows). When you load a cif file it will ask for an intensity cutoff and d-spacing cutoff (to basically remove low intensity peaks and unnecessary small d-spacings). To get a jcpds, it just needs to be saved after. I also think that the editor in Dioptas can be made stand alone, so that it can be used as a general jcpds editor.
-  (2) I personally do not like xml, because it has the strange concept of attributes and values, which is not needed for this case in my opinion. I would vote for JSON. Those are basically text files of nested python dictionaries and can be read very easily in almost any language.The file Mark wrote in jcpds and xml would look like this by just a basic conversion:
+
+(2) I personally do not like xml, because it has the strange concept of attributes and values, which is not needed for this case in my opinion. I would vote for JSON. Those are basically text files of nested python dictionaries and can be read very easily in almost any language.The file Mark wrote in jcpds and xml would look like this by just a basic conversion:
 
 ```
 {
