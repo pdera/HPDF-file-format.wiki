@@ -24,20 +24,35 @@ Looking at JCPDS version 4 it seems to me that we have 3 categories of keywords:
 We may want to include more categories.
 
 Maybe we could introduce new keywords that use special characters to emphasize hierarchy of keyword dependencies, the way that e.g. CIF format does this:
+
 VOLUME0 =254.2
+
 VOLUME0_sig = 0.2
+
 VOLUME0_source = Shim et al. (2010) Amr. Mineral 1, 001-002
+
 VOLUME0_method =Rietveld refinement
+
 VOLUME0_source =A^3
 
+
 K0: 164.2
+
 K0_sig:  0.3
+
 K0_source: Shim et al. (2010) Amr. Mineral 1, 001-002
+
 K0_type: BM3
+
 K0_unit: GPa
+
 K0_method =DFT_GGA
+
 K0_DP =4.2
+
 K0_DP_sig =0.3
+
 K0_DP_source = Shim et al. (2010) Amr. Mineral 1, 001-002
+
 K0_DP_method = DFT_GGA
 
