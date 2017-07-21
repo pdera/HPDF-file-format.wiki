@@ -1,4 +1,4 @@
-# High Pressure Diffraction File Format 
+# HPDF: High Pressure Diffraction File Format 
 
 HPDF (High Pressure Diffraction File) files, formerly known in high-pressure research community as JCPDS files allow storing information about the crystal structure, diffraction pattern, and thermoelastic behavior of crystalline materials in plain text ASCI format.
 
