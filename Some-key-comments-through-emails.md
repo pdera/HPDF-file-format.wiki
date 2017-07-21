@@ -26,35 +26,6 @@ For the case of putting multiple sets of K0 and K0’ for example, we can make H
 
 It is the ICDD who takes care of the JCPDS (Joint Committee on Powder Diffraction Standards) data format, while the HPDF data standard will be approved and promulgated by the COMPRES?
 
-# Possible workshop
-
-### V. Prakapenka
-
-I would still prefer to have face-to-face discussion in depth of 1) and 2) then propose/define versions for 3). Although agree that 3) and 4) will need more time and should be done as Mark suggested.
-
-### M. Whitaker
-
-I would play devil's advocate similar to Mark. Having a workshop solely on this might be overkill. However, Dan mentioned at COMPRES the possibility of having a more extended workshop regarding software solutions. What if we combined this discussion into part of that type of workshop? 
-
-Have a multi day workshop where we go through DIOPTAS, Pytheos, and perhaps other software solutions. Show what it is they can do and what their limitations are, and follow that with a discussion of community needs and where these solutions should go. It could easily be a three day gathering, and I could see then one of the days devoted to this topic of extensibility and reimagining of the current jcpds file and it's potential usage. 
-
-Am I pipe dreaming, or does this sound like a possible solution that could kill several birds with one air travel requirement?
-
-### D. Shim
-
-I am pursuing a separate data program for COMPRES particularly intended for graduate students and postdocs.  I do not think JCPDS would be the most exciting topic for them.  So I would rather have a separate venue for JCPDS.  
-
-I see the point Mark made.  But I agree more with Jin that we need to talk and brain storm first.  To me, re-unification of the format is not sufficient.  The peak position accuracy from current JCPDS method is not sufficient for the resolution of angle dispersive.  How can we incorporate crystal structure changes and axial ratio changes into the JCPDS, so that we can achieve much needed accuracy of peak position predictions through JCPDS.  This is the key and this would not be achievable without everyone in the same room for 1 day.
-
-Given the discussion so far, I am encouraged how much we can do through email.  However, inevitably this enthusiasm will decay with time if we keep relying on emailing.  So one day high-energy, high-concentration meeting to lay out the plan would give us the highest chance to make this actually happen.  Once we lay out a road map, coding would be way more efficient.
-
-I also feel the pain of traveling.  One we could think about is to do: pre-AGU 1-day meeting, or even video-conference. 
-
-### K. Dziubek
-
-A video conference would be much more suitable to me, since I am afraid I will not be able to go to the US for a one-day JCPDS specific meeting.
- 
-
 # Should we have a table of d-spacing, intensity, hkl in HPDF
 
 ### J. Zhang
