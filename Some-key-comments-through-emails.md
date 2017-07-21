@@ -31,7 +31,7 @@ Am I pipe dreaming, or does this sound like a possible solution that could kill 
 
 ### D. Shim
 
-I am pursuing a separate data winter school program for COMPRES particularly intended for graduate students and postdocs.  I do not think JCPDS would be the most exciting topic for them.  So I would rather have a separate venue for JCPDS.  
+I am pursuing a separate data program for COMPRES particularly intended for graduate students and postdocs.  I do not think JCPDS would be the most exciting topic for them.  So I would rather have a separate venue for JCPDS.  
 
 I see the point Mark made.  But I agree more with Jin that we need to talk and brain storm first.  To me, re-unification of the format is not sufficient.  The peak position accuracy from current JCPDS method is not sufficient for the resolution of angle dispersive.  How can we incorporate crystal structure changes and axial ratio changes into the JCPDS, so that we can achieve much needed accuracy of peak position predictions through JCPDS.  This is the key and this would not be achievable without everyone in the same room for 1 day.
 
