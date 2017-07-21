@@ -15,7 +15,7 @@ currently ignored.
 
 ***
 
-Right now the JCPDS keyword names are strings composed of only common characters, and terminated with colon.  It seems that we need a little more hierarchical complexity:
+Right now the JCPDS keyword names are strings composed of only common characters, and terminated with a colon.  It seems that we need a little more hierarchical complexity:
 Looking at JCPDS version 4 it seems to me that we have 3 categories of keywords:
 1.	Special keywords – no need to specify uncertainties or source
 2.	Thermoelastic keywords – each parameter should have associated keywords specifying both uncertainty and source. Most of these will have associated keywords specifying P and T dependencies (which also require additional associated keywords specifying uncertainty and source). For most of these there may (or may not) be a need to specify definition/equation type (e.g. EoS type)
