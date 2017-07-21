@@ -1,11 +1,12 @@
 ### # List of keywords supported in JCPDS format VERSION 4 (according to the IDL JCPDS class library created by Mark Rivers)
 
-**COMMENT:**    Any information describing the material, literature
-           references, etc.  There can be multiple comment lines
+**COMMENT:**    Any information describing the material, literature references, etc.  There can be multiple comment lines
            per file.
+
 **K0:**         The bulk modulus in GPa.
-**K0P:**        The change in K0 with pressure, for Birch-Murnaghan
-           equation of state.  Dimensionless.
+
+**K0P:**        The change in K0 with pressure, for Birch-Murnaghan equation of state.  Dimensionless.
+
 **DK0DT: **     The temperature derivative of K0, GPa/K.
 **DK0PDT:**     The temperature derivative of K0P, 1/K.
 **SYMMETRY:**   One of CUBIC, TETRAGONAL, HEXAGONAL, RHOMBOHEDRAL,
