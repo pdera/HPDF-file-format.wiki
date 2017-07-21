@@ -1,4 +1,4 @@
-# List of keywords supported in JCPDS format VERSION 4 (according to the IDL JCPDS class library created by Mark Rivers)
+### # List of keywords supported in JCPDS format VERSION 4 (according to the IDL JCPDS class library created by Mark Rivers)
 
 **COMMENT:**    Any information describing the material, literature
            references, etc.  There can be multiple comment lines
@@ -35,7 +35,7 @@
            Angstrom, the relative intensity is given (0-100), and the H, K, L indices are defined.
 
 ***
-# List of keywords postulated for HPDF format VERSION 1
+### # List of keywords postulated for HPDF format VERSION 1
 
 **COMMENT:**    Any information describing the material, literature
            references, etc.  There can be multiple comment lines
