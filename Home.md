@@ -1,0 +1,15 @@
+# High Pressure Diffraction File Format 
+
+HPDF (High Pressure Diffraction File) files, formerly known in high-pressure research community as JCPDS files allow storing information about the crystal structure, diffraction pattern, and thermoelastic behavior of crystalline materials in plain text ASCI format.
+
+# Links 
+Here is a link to the COMPTECH JCPDS card website created by Bin Chen:
+[COMPTECH JCPDS](http://comptech.compres.us/tools/jcpds_intro.html)
+
+Here is a link to the IDL JCPDS class library created by Mark Rivers:
+[IDL JCPDS class library](http://cars9.uchicago.edu/software/idl/jcpds_class.html)
+
+# Description and Rules of the HPDF format
+* Each line of the HPDF file starts with a keyword, which is a string up to 8 upper case characters, terminated with a semicolon. 
+* The keywords typically define type of parameter characterizing given material, however, there are also special keywords, e.g. describing  version of the HPDF file (VERSION:), allowing to include comments (COMMENT:), etc.
+* The keyword is followed by a parameter value, which can be numeric or string type. 
