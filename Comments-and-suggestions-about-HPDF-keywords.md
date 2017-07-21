@@ -1,0 +1,1 @@
+Among things we should add to the HPDF format are uncertainties (e.g. for cell parameter, bulk moduli, thermal expansivities, etc.)
