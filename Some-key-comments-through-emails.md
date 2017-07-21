@@ -1,3 +1,10 @@
+# What to include in HPDF
+
+### V. Prakapenka
+
+The idea of having new JCPDS format is not only for structural XRD analysis at high P-T, but also having potential for expanding it to include elastic, electronic and optical properties used for Brillouin, Raman, Mossbauer etc spectroscopy, at the same time keeping file format simple and flexible in terms of available data type for particular phase.
+
+
 # Organization of HPDF database
 
 ### P. Dera
@@ -20,6 +27,10 @@ For the case of putting multiple sets of K0 and K0’ for example, we can make H
 It is the ICDD who takes care of the JCPDS (Joint Committee on Powder Diffraction Standards) data format, while the HPDF data standard will be approved and promulgated by the COMPRES?
 
 # Possible workshop
+
+### V. Prakapenka
+
+I would still prefer to have face-to-face discussion in depth of 1) and 2) then propose/define versions for 3). Although agree that 3) and 4) will need more time and should be done as Mark suggested.
 
 ### M. Whitaker
 
@@ -45,6 +56,19 @@ A video conference would be much more suitable to me, since I am afraid I will n
  
 
 # Should we have a table of d-spacing, intensity, hkl in HPDF
+
+### J. Zhang
+
+This is a really exciting discussion. 😊 Przemek has made a great summary of the possible information that could be integrated into the new JCPDS data format. This almost makes me feel if we can do this well, this will be our natural high-pressure mineral physics data base. 
+
+However, at the same time, we could also see that there are a lot (really, a lot) we can actually think about to fill in this file.  
+Shall we do it step by step (e.g. restrict its use only for displaying diffraction peaks with all parameters needed) or try to have a data file format to include all the possible thermoelastic parameters (e.g. individual single-crystal elastic moduli)?
+
+If we restrict the use only for displaying diffraction peaks with all parameters needed, adding the information like space group will definitely be very helpful..... Eventually, we probably would like to have everything included... but at the same time, I could imagine, this will be a huge amount of work.
+
+Mark's point #1, might be the most important question we need to think and discuss for now....
+
+
 
 ### K. Dziubek
 
