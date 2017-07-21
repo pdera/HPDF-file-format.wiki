@@ -9,7 +9,7 @@ Here is a link to the COMPTECH JCPDS card website created by Bin Chen:
 Here is a link to the IDL JCPDS class library created by Mark Rivers:
 [IDL JCPDS class library](http://cars9.uchicago.edu/software/idl/jcpds_class.html)
 
-Here is a link to the current HPDF keyword dictionary:
+Here is a link to the current JCPDS version 4 keyword dictionary:
 [Keyword dictionary ](https://github.com/pdera/HPDF-file-format/wiki/HPDF-keyword-dictionary)
 
 
@@ -19,3 +19,6 @@ Here is a link to the current HPDF keyword dictionary:
 * The keywords typically define type of parameter characterizing given material, however, there are also special keywords, e.g. describing  version of the HPDF file (VERSION:), allowing to include comments (COMMENT:), etc.
 * The keyword is followed by a parameter value, which can be numeric or string type. 
 * Some parameters/keywords require multiple numeric values (array of numbers). An example of this is DIHKL: which in JCPDS version 4 requires 5 numeric values corresponding to d-spacing, intensity and three hkl indices.
+* Keyword names do not use special characters.
+* Lines that do not start with a keyword are ignored.
+
