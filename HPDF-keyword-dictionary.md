@@ -67,5 +67,5 @@ per file
 
 ***
 
-### List of keywords postulated for HPDF format VERSION 1
+### List of keywords postulated for HPDF format version 1
 
