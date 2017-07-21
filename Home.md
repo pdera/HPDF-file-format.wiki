@@ -9,7 +9,9 @@ Here is a link to the COMPTECH JCPDS card website created by Bin Chen:
 Here is a link to the IDL JCPDS class library created by Mark Rivers:
 [IDL JCPDS class library](http://cars9.uchicago.edu/software/idl/jcpds_class.html)
 
-Here is a link to the current HPDF keyword library:
+Here is a link to the current HPDF keyword dictionary:
+[Keyword dictionary ](https://github.com/pdera/HPDF-file-format/wiki/HPDF-keyword-dictionary)
+
 
 
 # Description and Rules of the HPDF format
