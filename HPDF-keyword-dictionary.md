@@ -2,7 +2,7 @@ Here is a link to a wiki page where you can post comments request and suggestion
 
 [Comments and suggestions regarding existing or new kewords](https://github.com/pdera/HPDF-file-format/wiki/Comments-and-suggestions-about-HPDF-keywords)
 
-### # List of keywords for JCPDS format VERSION 4 (as defined by IDL class library created by Mark Rivers):
+### List of keywords for JCPDS format VERSION 4 (as defined by IDL class library created by Mark Rivers):
 
 **COMMENT:**    Any information describing the material, literature references, etc.  There can be multiple comment lines
            per file
@@ -55,7 +55,7 @@ Here is a link to a wiki page where you can post comments request and suggestion
 
 ***
 
-### # List of keywords postulated for HPDF format VERSION 1
+### List of keywords postulated for HPDF format VERSION 1
 
 **COMMENT:**    Any information describing the material, literature references, etc.  There can be multiple comment lines
            per file
