@@ -36,6 +36,7 @@ Dan
 (1) Dioptas can create jcpds files from cif files on every platform (Dan's solution is based on pymatgen which does not work on windows). When you load a cif file it will ask for an intensity cutoff and d-spacing cutoff (to basically remove low intensity peaks and unnecessary small d-spacings). To get a jcpds, it just needs to be saved after. I also think that the editor in Dioptas can be made stand alone, so that it can be used as a general jcpds editor.
   (2) I personally do not like xml, because it has the strange concept of attributes and values, which is not needed for this case in my opinion. I would vote for JSON. Those are basically text files of nested python dictionaries and can be read very easily in almost any language.The file Mark wrote in jcpds and xml would look like this by just a basic conversion:
 
+```
 {
     'VERSION': 4,
     'COMMENT': 'CaO, EOS by Richet et al., 1988',
@@ -59,9 +60,11 @@ Dan
     'DIHKL':  [0.8131,  10,  [5,  3,  1]],
     'DIHKL':  [0.8018,  16,  [6,  0,  0]],
  }
+```
 
 However, I would make some rearrangements to make it more extensible and useful for different EOS or maybe even multiple in the file:
 
+```
 {
     "VERSION": 4,
     "COMMENT": "CaO, EOS by Richet et al., 1988",
@@ -95,6 +98,7 @@ However, I would make some rearrangements to make it more extensible and useful 
         "13":  [0.8018,  16,  [6,  0,  0]]
     }  
  }
+```
 I also think the reflection list should not have d-spacings because they are easy to calculate and in case multiple EOS are saved in one jcpds, we could choose the V0, a0, b0, etc. based on the EOS. if the indices in the reflection list should be there or not on could certainly discuss.
 
 
