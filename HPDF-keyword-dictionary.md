@@ -1,3 +1,7 @@
+Here is a link to a wiki page where you can post comments request and suggestions regarding existing or desired new keywords:
+
+***
+
 ### # List of keywords supported in JCPDS format VERSION 4 (according to the IDL JCPDS class library created by Mark Rivers)
 
 **COMMENT:**    Any information describing the material, literature references, etc.  There can be multiple comment lines
