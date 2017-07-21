@@ -6,6 +6,8 @@ Here is a link to a wiki page where you can post comments request and suggestion
 
 ### List of keywords supported in JCPDS format version 4 (as defined by IDL class library created by Mark Rivers):
 
+> *** Special Keywords
+
 **COMMENT:**    Any information describing the material, literature references, etc.  There can be multiple comment lines
            per file
 
