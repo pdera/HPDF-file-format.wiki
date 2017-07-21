@@ -9,6 +9,9 @@ Here is a link to the COMPTECH JCPDS card website created by Bin Chen:
 Here is a link to the IDL JCPDS class library created by Mark Rivers:
 [IDL JCPDS class library](http://cars9.uchicago.edu/software/idl/jcpds_class.html)
 
+Here is a link to the current HPDF keyword library:
+
+
 # Description and Rules of the HPDF format
 * Each line of the HPDF file starts with a keyword, which is a string up to 8 upper case characters, terminated with a semicolon. 
 * The keywords typically define type of parameter characterizing given material, however, there are also special keywords, e.g. describing  version of the HPDF file (VERSION:), allowing to include comments (COMMENT:), etc.
